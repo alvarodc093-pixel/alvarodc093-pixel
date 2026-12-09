@@ -1,6 +1,6 @@
 <h1 align="center">Álvaro Domingo Cordón</h1>
 
-<p align="center"><b>Data Analyst Junior · SQL · Python · Power BI</b></p>
+<p align="center"><b>Data Analyst · IA aplicada · SQL · Python · Power BI · Machine Learning</b></p>
 
 <p align="center">
   Convierto datos en decisiones de negocio con SQL, Power BI y estadística: análisis de e-commerce, dashboards de ventas, A/B tests y segmentación de clientes, siempre con datos reales y tests.
@@ -15,14 +15,14 @@
 </p>
 
 <p align="center">
-  <b>Buscando mi primer puesto como Data Analyst</b> · Remoto o híbrido · Cádiz / Sevilla (España) · Español e inglés
+  <b>Buscando mi primer puesto como Data Analyst</b> · Remoto o híbrido · Cádiz / Sevilla (España) · Español e inglés (bilingüe)
 </p>
 
 ---
 
 ## Sobre mí
 
-Data Analyst formado en el bootcamp de Data Analyst e IA de **Upgrade Hub**. Vengo del sector dental (higiene bucodental, laboratorio y diseño CAD/CAM), donde aprendí a trabajar con precisión, control de calidad y trato con el cliente. Hoy aplico ese rigor a los datos: cada proyecto que publico usa datos reales, documenta sus limitaciones y se puede probar en vivo.
+Data Analyst formado en el bootcamp de Data Analyst e IA de **Upgrade Hub**, con prácticas de verano en empresa. Vengo del sector dental (higiene bucodental, laboratorio y diseño CAD/CAM), donde aprendí a trabajar con precisión, control de calidad y trato con el cliente. Hoy aplico ese rigor a los datos: cada proyecto que publico usa datos reales, documenta sus limitaciones y se puede probar en vivo.
 
 ## Qué aporto
 
@@ -32,6 +32,7 @@ Data Analyst formado en el bootcamp de Data Analyst e IA de **Upgrade Hub**. Ven
 - **Estadística y experimentación:** A/B testing con intervalos de confianza, bootstrap y enfoque bayesiano; segmentación RFM y valor de vida del cliente (CLV).
 - **Visualización y storytelling:** dashboards interactivos en Streamlit y gráficos que responden a una pregunta de negocio concreta.
 - **Machine learning aplicado:** modelos de clasificación y de previsión con scikit-learn, siempre comparados con un baseline y validados por fecha.
+- **IA generativa:** asistentes RAG que citan sus fuentes, con LLM (Claude, DeepSeek), embeddings con Ollama y ChromaDB, y evaluación de sus respuestas.
 - **Ingeniería analítica (dbt):** modelos por capas (staging → marts), modelo en estrella, cargas incrementales, contratos de datos, tests y documentación con linaje.
 - **Pipelines de datos (ETL):** ingesta desde APIs REST con caché y reintentos, y actualizaciones automáticas con GitHub Actions.
 - **Buenas prácticas:** Git, tests con pytest, integración continua con GitHub Actions, documentación clara y resultados reproducibles.
@@ -69,11 +70,11 @@ Otros proyectos (previsión de energía solar, churn de jugadores, pipelines de 
 
 ## Qué busco
 
-Mi primer puesto como **Data Analyst Junior**, en remoto o híbrido desde España, preferiblemente en tecnología, e-commerce o videojuegos.
+Mi primer puesto como **Data Analyst**, en remoto o híbrido desde España, preferiblemente en tecnología, e-commerce o videojuegos.
 
 ## In English
 
-Junior Data Analyst (SQL · Python · Power BI) open to remote roles. Highlights: [Steam Launch Radar](https://github.com/alvarodc093-pixel/steam-launch-radar) (capstone: ML model, RAG assistant and Power BI dashboard in a live app), [an e-commerce analysis in SQL](https://github.com/alvarodc093-pixel/Olist-SQL-Analysis), [a Power BI sales dashboard with 28 DAX measures](https://github.com/alvarodc093-pixel/Contoso-Retail-PowerBI), [RFM segmentation with a lifetime-value model](https://github.com/alvarodc093-pixel/Customer-Segmentation-RFM), [an A/B test of 588k users](https://github.com/alvarodc093-pixel/Marketing-AB-Test) and [a dbt pipeline on 972k bike-share trips](https://github.com/alvarodc093-pixel/CitiBike-dbt-Analytics). All use real data and the last five have tests, CI and an English summary. [CV in English](https://alvarodc093-pixel.github.io/alvarodc093.github.io/CV_Alvaro_Domingo_EN.pdf).
+Data Analyst (SQL · Python · Power BI · applied AI) open to remote roles. Bilingual in English (US citizen). Highlights: [Steam Launch Radar](https://github.com/alvarodc093-pixel/steam-launch-radar) (capstone: ML model, RAG assistant and Power BI dashboard in a live app), [an e-commerce analysis in SQL](https://github.com/alvarodc093-pixel/Olist-SQL-Analysis), [a Power BI sales dashboard with 28 DAX measures](https://github.com/alvarodc093-pixel/Contoso-Retail-PowerBI), [RFM segmentation with a lifetime-value model](https://github.com/alvarodc093-pixel/Customer-Segmentation-RFM), [an A/B test of 588k users](https://github.com/alvarodc093-pixel/Marketing-AB-Test) and [a dbt pipeline on 972k bike-share trips](https://github.com/alvarodc093-pixel/CitiBike-dbt-Analytics). All use real data and the last five have tests, CI and an English summary. [CV in English](https://alvarodc093-pixel.github.io/alvarodc093.github.io/CV_Alvaro_Domingo_EN.pdf).
 
 <p align="center">
   <a href="mailto:alvarodc093@gmail.com"><b>alvarodc093@gmail.com</b></a> · <a href="https://www.linkedin.com/in/alvaro-domingo/"><b>linkedin.com/in/alvaro-domingo</b></a>
